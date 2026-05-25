@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>连线</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="top-bar" aria-label="关卡状态">
+        <div>
+          <p class="eyebrow">Level</p>
+          <h1 id="levelTitle">1</h1>
+        </div>
+        <div class="progress-pill" id="progressText">已连接 0/0</div>
+      </header>
+
+      <section class="stats-row" aria-label="棋盘信息">
+        <span id="sizeText">Size: 4x4</span>
+        <span id="fillText">Filled: 0/16</span>
+      </section>
+
+      <section class="board-wrap" aria-label="连线棋盘">
+        <div id="board" class="board"></div>
+      </section>
+
+      <section class="controls-row" aria-label="游戏操作">
+        <button id="undoButton" class="tool-button" type="button" disabled>
+          <span aria-hidden="true">↶</span>
+          <span>Undo</span>
+          <span class="tool-count" id="undoCount">5</span>
+        </button>
+        <button id="resetButton" class="tool-button" type="button" disabled>
+          <span aria-hidden="true">↻</span>
+          <span>Reset</span>
+          <span class="tool-count" id="resetCount">3</span>
+        </button>
+      </section>
+
+      <footer class="status-bar">
+        <p id="statusText">第 1 关</p>
+        <button id="nextLevelButton" class="next-button" type="button" hidden>
+          <span>下一关</span>
+          <span aria-hidden="true">›</span>
+        </button>
+      </footer>
+    </main>
+
+    <script defer src="./src/app.js"></script>
+  </body>
+</html>
